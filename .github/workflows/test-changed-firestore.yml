@@ -44,7 +44,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
           cache: 'yarn'
       - name: Test setup and yarn install
         run: |
@@ -99,7 +99,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
       - name: Test setup and yarn install
         run: cp config/ci.config.json config/project.json
       - name: Run compat tests
@@ -127,7 +127,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
       - name: Test setup and yarn install
         run: cp config/ci.config.json config/project.json
       - name: Run tests
@@ -157,7 +157,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
       - name: Test setup against nightly Firestore
         env:
           INTEG_TESTS_GOOGLE_SERVICES: ${{ secrets.FIRESTORE_SDK_NIGHTLY_PROJECT_JSON }}
@@ -188,7 +188,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
       - name: Test setup and yarn install
         run: |
           cp config/ci.config.json config/project.json
@@ -220,7 +220,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
       - name: Test setup and yarn install
         run: |
           cp config/ci.config.json config/project.json
@@ -250,7 +250,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
           cache: 'yarn'
       - name: Test setup
         run: |
@@ -287,7 +287,7 @@ jobs:
       - name: Set up Node (24)
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # ratchet:actions/setup-node@v7
         with:
-          node-version: 24.22.1
+          node-version: 24.22.3
           cache: 'yarn'
       - name: Test setup
         run: |
